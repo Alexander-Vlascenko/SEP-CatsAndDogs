@@ -1,3 +1,6 @@
 
 Oxford-IIIT_Pet_Dataset/images.tar.gz
 *.tar.gz
+
+Oxford-IIIT_Pet_Dataset/
+*.tar.gz
