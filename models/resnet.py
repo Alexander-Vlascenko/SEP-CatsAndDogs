@@ -1,0 +1,20 @@
+import torch
+import torch.nn as nn
+from torchvision.models import ResNet18_Weights, resnet18
+
+
+class ResNet18Classifier(nn.Module):
+    def __init__(self, num_classes: int = 20, pretrained: bool = True, freeze_backbone: bool = False):
+        super().__init__()
+        weights = ResNet18_Weights.DEFAULT if pretrained else None
+        self.backbone = resnet18(weights=weights)
+
+        if freeze_backbone:
+            for param in self.backbone.parameters():
+                param.requires_grad = False
+
+        in_features = self.backbone.fc.in_features
+        self.backbone.fc = nn.Linear(in_features, num_classes)
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        return self.backbone(x)
