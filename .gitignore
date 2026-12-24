@@ -6,3 +6,4 @@ Oxford-IIIT_Pet_Dataset/
 *.tar.gz
 
 .vscode
+__pycache__/
