@@ -1,0 +1,23 @@
+{
+    "Abyssinian": 0,
+    "Bengal": 1,
+    "Birman": 2,
+    "Bombay": 3,
+    "British_Shorthair": 4,
+    "Maine_Coon": 5,
+    "Ragdoll": 6,
+    "Sphynx": 7,
+    "Persian": 8,
+    "Siamese": 9,
+    "Beagle": 10,
+    "Pug": 11,
+    "Boxer": 12,
+    "Shiba_Inu": 13,
+    "Samoyed": 14,
+    "Golden_Retriever": 15,
+    "German_Shepherd": 16,
+    "Siberian_Husky": 17,
+    "Dalmatian": 18,
+    "Rottweiler": 19,
+    "reject": -1
+}
